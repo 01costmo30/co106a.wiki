@@ -1,6 +1,6 @@
 Welcome to the co106a wiki!
 # LEARNING NOTE
-## 9/14
+### 9/14
 * learn how to use nand to create other stuff.
-## 10/5
+### 10/5
 * So far I can came up with almost every single homework's solutions by myself (though they may not be the best one) except the ALU, I try to thought through alot but I just couldn't figure out how to do the zr & ng without connect to the output pin, so I tried to found the answer on the Internet. Luckily, I found a cool solution on the [stackoverflow](https://stackoverflow.com/questions/576242/how-do-i-set-output-flags-for-alu-in-nand-to-tetris-course) and I totally think that guy is a genius !!! I never thought that you only need to make the And's both inputs the same as the output you want to put and the output will totally be the same to the input. Also, you can freely use the output which you have already set to another variable, and the output won't be affected. But unfortunately, sience I don't have the Or16way, I still can't figure out how to do the zr part, I mean, HOW COME the input be 16 bits but the outout just 1 bit ? Even though I have Or8way but due to the sub bus can't be used, it just totally a dead end. WELL, I guess it still have other genius solution that I haven't found out, I will keep digging in anyway.
